@@ -1,16 +1,16 @@
 {
-  "cpg-intelligence-os": {
-    "bytes": 1046973,
-    "caption": "AI back office for CPG brands: invoices, cash matching...",
-    "key": "1fab80ce8d87e831",
-    "source": "https://raw.githubusercontent.com/AKilalours/cpg-intelligence-os/HEAD/docs/media/today.gif",
-    "title": "CPG Intelligence OS"
-  },
   "plumbline": {
     "bytes": 265138,
     "caption": "Data ingestion that proves it is right.",
     "key": "de2a6da8c3447469",
     "source": "https://raw.githubusercontent.com/AKilalours/plumbline/HEAD/docs/img/stream.gif",
     "title": "Plumbline"
+  },
+  "streaming-canvas-search-ltr": {
+    "bytes": 129596,
+    "caption": "Search \u00b7 rank \u00b7 discover",
+    "key": "95e3ca234164d086",
+    "source": "https://raw.githubusercontent.com/AKilalours/streaming-canvas-search-ltr/HEAD/docs/site/assets/search-flow.gif",
+    "title": "StreamLens"
   }
 }
