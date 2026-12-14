@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T21:37+00:00",
+  "generated": "2026-12-14T14:06+00:00",
   "repos": [
     {
       "name": "AI-Powered-Health-Risk-Prediction-System-for-Multi-Disease-Diagnosis",
@@ -342,6 +342,15 @@
       "blurb": "AI concierge that turns one sentence into an approved, on-policy dinner booking. Multi-agent, typed tools, Postgres-enforced approvals, evals on every push.",
       "url": "https://github.com/AKilalours/thursday-dinner-concierge",
       "demo": "https://akilalours.github.io/thursday-dinner-concierge/"
+    },
+    {
+      "name": "tieout",
+      "title": "Tieout",
+      "category": "llm",
+      "reason": "keywords (llm 4 vs trust 0)",
+      "blurb": "A messy deal pack in. An underwriting workbook, an offering memo and buyer emails out.",
+      "url": "https://github.com/AKilalours/tieout",
+      "demo": null
     },
     {
       "name": "wine-Quality-prediction-using-neural-networks",
