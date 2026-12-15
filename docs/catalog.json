@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T14:06+00:00",
+  "generated": "2026-12-15T13:57+00:00",
   "repos": [
     {
       "name": "AI-Powered-Health-Risk-Prediction-System-for-Multi-Disease-Diagnosis",
@@ -347,7 +347,7 @@
       "name": "tieout",
       "title": "Tieout",
       "category": "llm",
-      "reason": "keywords (llm 4 vs trust 0)",
+      "reason": "keywords (llm 8 vs trust 0)",
       "blurb": "A messy deal pack in. An underwriting workbook, an offering memo and buyer emails out.",
       "url": "https://github.com/AKilalours/tieout",
       "demo": null
