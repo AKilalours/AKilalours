@@ -1,8 +1,9 @@
 <div align="center">
 
+<!-- ASCII profile card, refreshed daily by .github/workflows/refresh-card.yml -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AKilalours/AKilalours/main/assets/hero-dark.svg" />
-  <img src="https://raw.githubusercontent.com/AKilalours/AKilalours/main/assets/hero-light.svg" alt="Akila Lourdes Miriyala Francis, machine learning engineer" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ascii/dark_mode.svg" />
+  <img src="assets/ascii/light_mode.svg" alt="Akila Lourdes Miriyala Francis: ASCII portrait with live GitHub stats" width="100%" />
 </picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3600&pause=1000&center=true&vCenter=true&width=900&color=58A6FF&lines=Machine+learning+engineer+%C2%B7+Brooklyn%2C+NY;BEV+perception+%C2%B7+agentic+RAG+%C2%B7+learning-to-rank;I+publish+the+numbers%2C+including+the+bad+ones" alt="" />
@@ -25,18 +26,6 @@ MS Artificial Intelligence at LIU Brooklyn, graduating December 2026. Machine le
 intern on the R&D team at Jaan Health, working on clinical NLP over patient care
 timelines.
 
-<div align="center">
-
-<!-- Computed in .github/workflows/profile-stats.yml straight from GitHub's GraphQL
-     contributionsCollection over a rolling 365 days, the same source the profile
-     header uses. Third-party stat services read the public REST API and miss private
-     contributions, so their numbers disagree with the profile. These do not. -->
-<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAKilalours%2FAKilalours%2Foutput%2Fcontrib.json&style=for-the-badge" alt="Contributions in the last 365 days" />
-<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAKilalours%2FAKilalours%2Foutput%2Fcommits.json&style=for-the-badge" alt="Commits" />
-<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAKilalours%2FAKilalours%2Foutput%2Fprs.json&style=for-the-badge" alt="Pull requests" />
-<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAKilalours%2FAKilalours%2Foutput%2Frepos.json&style=for-the-badge" alt="Public repositories" />
-
-</div>
 
 <br/>
 
