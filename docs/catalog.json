@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T06:34+00:00",
+  "generated": "2026-12-31T06:23+00:00",
   "repos": [
     {
       "name": "AI-Powered-Health-Risk-Prediction-System-for-Multi-Disease-Diagnosis",
@@ -53,6 +53,15 @@
       "reason": "catalog.json",
       "blurb": "",
       "url": "https://github.com/AKilalours/Bayesian-Network-Inference-Problem",
+      "demo": null
+    },
+    {
+      "name": "bedside-copilot",
+      "title": "Bedside copilot",
+      "category": "new",
+      "reason": "ambiguous (trust 11 vs health 7)",
+      "blurb": "Clinician-facing discharge note drafts and documentation checks from HL7 v2 and FHIR. Sample data only.",
+      "url": "https://github.com/AKilalours/bedside-copilot",
       "demo": null
     },
     {
