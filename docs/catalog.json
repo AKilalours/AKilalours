@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T06:23+00:00",
+  "generated": "2026-12-31T19:51+00:00",
   "repos": [
     {
       "name": "AI-Powered-Health-Risk-Prediction-System-for-Multi-Disease-Diagnosis",
@@ -77,7 +77,7 @@
       "name": "case-guide-copilot",
       "title": "Case guide copilot",
       "category": "new",
-      "reason": "ambiguous (llm 13 vs health 12)",
+      "reason": "ambiguous (health 12 vs llm 11)",
       "blurb": "Portfolio project: cited medical chronologies from sample PI records, firm Case Guides, mock case-management connector, voice intake. Sample data only.",
       "url": "https://github.com/AKilalours/case-guide-copilot",
       "demo": null
